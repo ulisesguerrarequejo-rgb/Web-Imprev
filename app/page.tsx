@@ -26,6 +26,9 @@ const secondaryServices = [
   ['04', 'Asistencia ante ITSS', 'Análisis técnico de requerimientos y apoyo documental ante actuaciones inspectoras.'],
 ];
 
+const contactEmail = 'implementandoprevencion@gmail.com';
+const contactEmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(contactEmail)}&su=${encodeURIComponent('Consulta sobre documentación preventiva')}`;
+
 const faqs = [
   ['¿Quién debe firmar el Plan de Seguridad y Salud?', 'El PSS se elabora para el contratista y debe ser asumido y firmado por este antes de someterlo a aprobación. Nuestro servicio es de asistencia técnica externa para su redacción y adaptación; la implantación en obra corresponde a la empresa contratista.'],
   ['¿Qué documentación necesito enviar?', 'Para una obra con proyecto: ESS o EBSS, memoria y planos del proyecto, presupuesto o PEM, datos de la empresa y una descripción real de medios, maquinaria y sistema de ejecución. Si falta algo, lo identificamos en la revisión inicial.'],
@@ -228,7 +231,7 @@ export default function Home() {
           <p>Más de 30 años de experiencia en todo tipo de obras de construcción, desde obra civil e infraestructuras hidráulicas hasta complejos industriales, edificación residencial y equipamientos dotacionales.</p>
           <p className="profile-principle"><strong>Asesoramiento técnico de alta calidad.</strong><span>Cada criterio y recomendación se fundamenta y justifica en la normativa vigente aplicable.</span></p>
           <div className="experience-tags"><span>Obra civil</span><span>Industria</span><span>Hidráulica</span><span>Edificación</span></div>
-          <div className="profile-sign"><strong>Ulises Guerra Requejo</strong><small>Implementado Prevención, S.L.</small></div>
+          <div className="profile-sign"><strong>Ulises Guerra Requejo</strong></div>
         </div>
       </section>
 
@@ -251,7 +254,7 @@ export default function Home() {
           <p>Completa estos datos para preparar una consulta estructurada por WhatsApp. La documentación técnica se solicita después por un canal específico.</p>
           <div className="contact-details">
             <a href="tel:+34607073928"><span>Teléfono / WhatsApp</span><strong>607 07 39 28</strong></a>
-            <a href="mailto:implementandoprevencion@gmail.com"><span>Correo</span><strong>implementandoprevencion@gmail.com</strong></a>
+            <a href={contactEmailUrl} target="_blank" rel="noreferrer" aria-label={`Escribir un correo a ${contactEmail}`}><span>Correo</span><strong>{contactEmail}</strong></a>
           </div>
         </div>
         <form className="lead-form" onSubmit={handleLead}>
