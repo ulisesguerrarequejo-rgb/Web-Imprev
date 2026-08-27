@@ -1,9 +1,10 @@
-sed: --: No such file or directory
 import type { Metadata } from 'next';
 import { Geist, Geist_Mono } from 'next/font/google';
 import './globals.css';
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/+$/, '');
+// Keep production metadata canonical even when the build runs in GitHub Actions
+// without a separately configured NEXT_PUBLIC_SITE_URL variable.
+const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || 'https://web-imprev.ulises-guerra-requejo.workers.dev').replace(/\/+$/, '');
 
 const geistSans = Geist({
   variable: '--font-geist-sans',
