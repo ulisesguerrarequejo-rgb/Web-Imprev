@@ -2,6 +2,7 @@ sed: --: No such file or directory
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "web-imprev",
+  "account_id": "8c5391edca3a51ce20e6ed90ad307b12",
   "main": "dist/server/index.js",
   "compatibility_date": "2026-05-15",
   "compatibility_flags": ["nodejs_compat"],
