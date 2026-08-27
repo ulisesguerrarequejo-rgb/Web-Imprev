@@ -231,7 +231,7 @@ export default function Home() {
           <p>Más de 30 años de experiencia en todo tipo de obras de construcción, desde obra civil e infraestructuras hidráulicas hasta complejos industriales, edificación residencial y equipamientos dotacionales.</p>
           <p className="profile-principle"><strong>Asesoramiento técnico de alta calidad.</strong><span>Cada criterio y recomendación se fundamenta y justifica en la normativa vigente aplicable.</span></p>
           <div className="experience-tags"><span>Obra civil</span><span>Industria</span><span>Hidráulica</span><span>Edificación</span></div>
-          <div className="profile-sign"><strong>Ulises Guerra Requejo</strong></div>
+          <div className="profile-sign"><strong>Ulises Guerra Requejo</strong><small>Implementando Prevención</small></div>
         </div>
       </section>
 
