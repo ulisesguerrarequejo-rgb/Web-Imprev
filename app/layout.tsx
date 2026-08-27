@@ -1,8 +1,9 @@
+sed: --: No such file or directory
 import type { Metadata } from 'next';
 import { Geist, Geist_Mono } from 'next/font/google';
 import './globals.css';
 
-const siteUrl = 'https://planes-seguridad-salud-ulises.ulisesguerra.chatgpt.site';
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/+$/, '');
 
 const geistSans = Geist({
   variable: '--font-geist-sans',
@@ -15,7 +16,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL(siteUrl),
+  ...(siteUrl ? { metadataBase: new URL(siteUrl) } : {}),
   title: {
     default: 'Planes de Seguridad y Salud | Implementando Prevención',
     template: '%s | Implementando Prevención',
@@ -28,7 +29,7 @@ export const metadata: Metadata = {
     description: 'Documentación preventiva para obras en España, con revisión técnica, precio orientativo por PEM y un proceso claro.',
     type: 'website',
     locale: 'es_ES',
-    url: siteUrl,
+    ...(siteUrl ? { url: siteUrl } : {}),
     siteName: 'Implementando Prevención',
     images: [{ url: '/og.jpg', width: 1200, height: 630, alt: 'Planes de Seguridad y Salud — documentación preventiva para obras en España' }],
   },
@@ -45,7 +46,7 @@ const structuredData = {
   '@type': 'ProfessionalService',
   name: 'Implementando Prevención',
   legalName: 'Implementado Prevención, S.L.',
-  url: siteUrl,
+  ...(siteUrl ? { url: siteUrl } : {}),
   email: 'implementandoprevencion@gmail.com',
   telephone: '+34607073928',
   areaServed: { '@type': 'Country', name: 'España' },

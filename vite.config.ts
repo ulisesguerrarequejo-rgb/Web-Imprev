@@ -1,15 +1,29 @@
+sed: --: No such file or directory
 import { sites } from '@openai/sites-vite-plugin';
 import tailwindcss from '@tailwindcss/postcss';
 import vinext from 'vinext';
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { defineConfig } from 'vite';
-import hostingConfig from './.openai/hosting.json';
 
 const SITE_CREATOR_PLACEHOLDER_DATABASE_ID =
   '00000000-0000-4000-8000-000000000000';
 
-const { d1, r2 } = hostingConfig;
+type HostingConfig = {
+  d1?: string | null;
+  r2?: string | null;
+};
+
+// Sites provides this file locally, but it is intentionally not committed to
+// GitHub because it contains an internal Sites project identifier. Cloudflare
+// builds therefore use an empty binding configuration.
+const hostingConfigPath = resolve('.openai', 'hosting.json');
+const hasHostingConfig = existsSync(hostingConfigPath);
+const hostingConfig: HostingConfig = hasHostingConfig
+  ? (JSON.parse(readFileSync(hostingConfigPath, 'utf8')) as HostingConfig)
+  : {};
+
+const { d1 = null, r2 = null } = hostingConfig;
 
 const publicAssets = [
   'logo-implementando-prevencion.webp',
@@ -76,7 +90,7 @@ export default defineConfig(async () => {
       : undefined,
     plugins: [
       vinext(),
-      sites(),
+      ...(hasHostingConfig ? [sites()] : []),
       selectedPublicAssets(),
       cloudflare({
         viteEnvironment: { name: 'rsc', childEnvironments: ['ssr'] },

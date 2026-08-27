@@ -1,0 +1,15 @@
+sed: --: No such file or directory
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "web-imprev",
+  "main": "dist/server/index.js",
+  "compatibility_date": "2026-05-15",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": true,
+  "assets": {
+    "directory": "dist/client"
+  },
+  "observability": {
+    "enabled": true
+  }
+}
