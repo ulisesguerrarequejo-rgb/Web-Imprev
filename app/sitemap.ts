@@ -1,7 +1,6 @@
-sed: --: No such file or directory
 import type { MetadataRoute } from 'next';
 
-const baseUrl = process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/+$/, '');
+const baseUrl = (process.env.NEXT_PUBLIC_SITE_URL || 'https://web-imprev.ulises-guerra-requejo.workers.dev').replace(/\/+$/, '');
 
 const routeUrl = (path: string) => (baseUrl ? `${baseUrl}${path}` : path);
 
