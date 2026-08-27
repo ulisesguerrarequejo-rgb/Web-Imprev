@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react';
 
 const email = 'implementandoprevencion@gmail.com';
+const emailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(email)}&su=${encodeURIComponent('Consulta sobre documentación preventiva')}`;
 
 export function SiteHeader({ home = false }: { home?: boolean }) {
   const href = (anchor: string) => home ? anchor : `/${anchor}`;
@@ -33,7 +34,7 @@ export function SiteFooter() {
       </div>
       <div className="footer-contact">
         <a href="tel:+34607073928">607 07 39 28</a>
-        <a href={`mailto:${email}`}>{email}</a>
+        <a href={emailUrl} target="_blank" rel="noreferrer" aria-label={`Escribir un correo a ${email}`}>{email}</a>
       </div>
       <p>Servicios profesionales para empresas con actividad en España.</p>
       <div className="footer-bottom">
