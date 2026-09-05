@@ -1,4 +1,3 @@
-sed: --: No such file or directory
 import { sites } from '@openai/sites-vite-plugin';
 import tailwindcss from '@tailwindcss/postcss';
 import vinext from 'vinext';
