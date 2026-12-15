@@ -6,6 +6,9 @@
   "compatibility_date": "2026-05-15",
   "compatibility_flags": ["nodejs_compat"],
   "workers_dev": true,
+  "vars": {
+    "NEXT_PUBLIC_SITE_URL": "https://www.implementandoprevencion.es"
+  },
   "assets": {
     "directory": "dist/client"
   },
