@@ -45,7 +45,7 @@ const structuredData = {
 };
 
 const whatsappUrl =
-  "https://wa.me/34644516701?text=Hola%2C%20quiero%20pedir%20presupuesto%20para%20un%20PSS%20o%20un%20Documento%20de%20Gesti%C3%B3n%20Preventiva.";
+  "https://wa.me/34607073928?text=Hola%2C%20quiero%20pedir%20presupuesto%20para%20un%20PSS%20o%20un%20Documento%20de%20Gesti%C3%B3n%20Preventiva.";
 
 export default function PssVsDgpGuidePage() {
   return (
@@ -58,7 +58,7 @@ export default function PssVsDgpGuidePage() {
         />
         <article>
           <section className="section content-hero">
-            <p className="eyebrow">Guía comparativa</p>
+            <p className="eyebrow"><span />Guía comparativa</p>
             <h1>¿Plan de Seguridad y Salud o Documento de Gestión Preventiva?</h1>
             <p className="content-lead">
               Respuesta breve: depende de si la obra tiene proyecto. Si hay
@@ -81,7 +81,7 @@ export default function PssVsDgpGuidePage() {
 
           <section className="section content-section">
             <div className="section-heading">
-              <p className="eyebrow">Comparativa</p>
+              <p className="eyebrow"><span />Comparativa</p>
               <h2>Diferencias de un vistazo</h2>
             </div>
             <div className="comparison-table-wrap">
@@ -126,7 +126,7 @@ export default function PssVsDgpGuidePage() {
 
           <section className="section content-section">
             <div className="section-heading">
-              <p className="eyebrow">Por qué se parecen</p>
+              <p className="eyebrow"><span />Por qué se parecen</p>
               <h2>Distinto régimen, contenido emparentado</h2>
               <p>
                 Ambos documentos persiguen lo mismo: que los trabajos se
@@ -150,7 +150,7 @@ export default function PssVsDgpGuidePage() {
 
           <section className="section content-section">
             <div className="section-heading">
-              <p className="eyebrow">Errores frecuentes</p>
+              <p className="eyebrow"><span />Errores frecuentes</p>
               <h2>Lo que conviene evitar</h2>
             </div>
             <div className="content-grid">
@@ -175,7 +175,7 @@ export default function PssVsDgpGuidePage() {
 
           <section className="section content-section">
             <div className="section-heading">
-              <p className="eyebrow">Pedir presupuesto</p>
+              <p className="eyebrow"><span />Pedir presupuesto</p>
               <h2>Qué enviar en cada caso</h2>
             </div>
             <div className="content-grid">
@@ -202,7 +202,7 @@ export default function PssVsDgpGuidePage() {
 
           <section className="section content-section">
             <div className="section-heading">
-              <p className="eyebrow">Fuentes primarias</p>
+              <p className="eyebrow"><span />Fuentes primarias</p>
               <h2>Normativa y guías oficiales</h2>
             </div>
             <ul className="source-list">
@@ -232,7 +232,7 @@ export default function PssVsDgpGuidePage() {
           <section className="section content-section">
             <div className="contact-card">
               <div>
-                <p className="eyebrow">Siguiente paso</p>
+                <p className="eyebrow"><span />Siguiente paso</p>
                 <h2>¿Ya sabes qué documento necesita tu obra?</h2>
                 <p>
                   Consulta el servicio de redacción de PSS y Documento de
@@ -245,10 +245,10 @@ export default function PssVsDgpGuidePage() {
                   Ver el servicio de redacción
                 </Link>
                 <a className="ghost-button" href={whatsappUrl} target="_blank" rel="noreferrer">
-                  WhatsApp 644 51 67 01
+                  WhatsApp 607 07 39 28
                 </a>
-                <a className="ghost-button" href="mailto:hola@implementandoprevencion.es">
-                  hola@implementandoprevencion.es
+                <a className="ghost-button" href="mailto:implementandoprevencion@gmail.com">
+                  implementandoprevencion@gmail.com
                 </a>
               </div>
             </div>
