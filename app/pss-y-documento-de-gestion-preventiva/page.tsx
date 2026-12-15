@@ -65,8 +65,8 @@ const structuredData = {
         "@type": "Organization",
         name: "Implementando Prevención",
         url: "https://www.implementandoprevencion.es/",
-        email: "hola@implementandoprevencion.es",
-        telephone: "+34644516701",
+        email: "implementandoprevencion@gmail.com",
+        telephone: "+34607073928",
       },
       offers: [
         {
@@ -97,7 +97,7 @@ const structuredData = {
 };
 
 const whatsappUrl =
-  "https://wa.me/34644516701?text=Hola%2C%20quiero%20pedir%20presupuesto%20para%20un%20PSS%20o%20un%20Documento%20de%20Gesti%C3%B3n%20Preventiva.";
+  "https://wa.me/34607073928?text=Hola%2C%20quiero%20pedir%20presupuesto%20para%20un%20PSS%20o%20un%20Documento%20de%20Gesti%C3%B3n%20Preventiva.";
 
 export default function PssDgpServicePage() {
   return (
@@ -109,7 +109,7 @@ export default function PssDgpServicePage() {
           dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
         />
         <section className="section content-hero">
-          <p className="eyebrow">Servicio de redacción técnica</p>
+          <p className="eyebrow"><span />Servicio de redacción técnica</p>
           <h1>PSS y Documento de Gestión Preventiva, según el régimen de tu obra</h1>
           <p className="content-lead">
             Si tu obra tiene proyecto, redactamos el Plan de Seguridad y Salud
@@ -132,7 +132,7 @@ export default function PssDgpServicePage() {
         <section className="section content-section">
           <div className="content-grid">
             <article className="content-card">
-              <p className="eyebrow">Obra con proyecto</p>
+              <p className="eyebrow"><span />Obra con proyecto</p>
               <h2>Plan de Seguridad y Salud (PSS)</h2>
               <p>
                 Analizamos el proyecto y el ESS/EBSS y desarrollamos el PSS por
@@ -150,7 +150,7 @@ export default function PssDgpServicePage() {
               <p className="content-price">Precio según PEM</p>
             </article>
             <article className="content-card">
-              <p className="eyebrow">Obra sin proyecto</p>
+              <p className="eyebrow"><span />Obra sin proyecto</p>
               <h2>Documento de Gestión Preventiva</h2>
               <p>
                 Cuando no hay proyecto no hay PSS que desarrollar: el documento
@@ -170,7 +170,7 @@ export default function PssDgpServicePage() {
 
         <section className="section content-section">
           <div className="section-heading">
-            <p className="eyebrow">Qué incluye</p>
+            <p className="eyebrow"><span />Qué incluye</p>
             <h2>Qué incluye el servicio</h2>
           </div>
           <div className="content-grid content-grid-four">
@@ -195,7 +195,7 @@ export default function PssDgpServicePage() {
 
         <section className="section content-section">
           <div className="section-heading">
-            <p className="eyebrow">Proceso y plazos</p>
+            <p className="eyebrow"><span />Proceso y plazos</p>
             <h2>Cómo trabajamos</h2>
           </div>
           <ol className="steps-grid">
@@ -228,7 +228,7 @@ export default function PssDgpServicePage() {
 
         <section className="section content-section">
           <div className="section-heading">
-            <p className="eyebrow">Documentación</p>
+            <p className="eyebrow"><span />Documentación</p>
             <h2>Qué debes enviarnos</h2>
           </div>
           <div className="content-grid">
@@ -269,7 +269,7 @@ export default function PssDgpServicePage() {
 
         <section className="section content-section">
           <div className="section-heading">
-            <p className="eyebrow">Preguntas frecuentes</p>
+            <p className="eyebrow"><span />Preguntas frecuentes</p>
             <h2>Antes de pedir presupuesto</h2>
           </div>
           <div className="faq-list">
@@ -292,7 +292,7 @@ export default function PssDgpServicePage() {
         <section className="section content-section">
           <div className="contact-card">
             <div>
-              <p className="eyebrow">Pedir presupuesto</p>
+              <p className="eyebrow"><span />Pedir presupuesto</p>
               <h2>Cuéntanos tu obra y te decimos qué documento necesitas</h2>
               <p>
                 Escríbenos por WhatsApp, llámanos o envíanos un correo con la
@@ -301,13 +301,13 @@ export default function PssDgpServicePage() {
             </div>
             <div className="contact-actions">
               <a className="primary-button" href={whatsappUrl} target="_blank" rel="noreferrer">
-                WhatsApp 644 51 67 01
+                WhatsApp 607 07 39 28
               </a>
-              <a className="ghost-button" href="tel:+34644516701">
-                Llamar al 644 51 67 01
+              <a className="ghost-button" href="tel:+34607073928">
+                Llamar al 607 07 39 28
               </a>
-              <a className="ghost-button" href="mailto:hola@implementandoprevencion.es">
-                hola@implementandoprevencion.es
+              <a className="ghost-button" href="mailto:implementandoprevencion@gmail.com">
+                implementandoprevencion@gmail.com
               </a>
             </div>
           </div>
