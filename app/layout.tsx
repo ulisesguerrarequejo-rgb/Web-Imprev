@@ -4,7 +4,7 @@ import './globals.css';
 
 // Keep production metadata canonical even when the build runs in GitHub Actions
 // without a separately configured NEXT_PUBLIC_SITE_URL variable.
-const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || 'https://web-imprev.ulises-guerra-requejo.workers.dev').replace(/\/+$/, '');
+const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || 'https://www.implementandoprevencion.es').replace(/\/+$/, '');
 
 const geistSans = Geist({
   variable: '--font-geist-sans',
