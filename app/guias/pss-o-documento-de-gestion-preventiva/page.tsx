@@ -107,7 +107,7 @@ export default function PssVsDgpGuidePage() {
                   <tr>
                     <th scope="row">Aprobación</th>
                     <td>El PSS se somete a la aprobación del Coordinador de Seguridad y Salud (CSS) antes del inicio de la obra.</td>
-                    <td>No sigue el trámite de aprobación propio del PSS: lo asume el contratista y lo utiliza para organizar y coordinar los trabajos.</td>
+                    <td>No sigue el trámite formal de aprobación propio del PSS. Su supervisión se realiza por cuenta del promotor a través del técnico competente que este designe, sin que el promotor tenga que revisarlo personalmente. Cuando interviene más de una empresa, o una empresa y trabajadores autónomos, o varios autónomos, el promotor designa un coordinador de seguridad y salud durante la ejecución, que comprueba la idoneidad del documento, le da el visto bueno o propone las modificaciones necesarias antes de iniciar los trabajos.</td>
                   </tr>
                   <tr>
                     <th scope="row">Apertura de centro de trabajo</th>
@@ -168,7 +168,7 @@ export default function PssVsDgpGuidePage() {
               </article>
               <article className="content-card">
                 <h3>Confundir redacción con aprobación o implantación</h3>
-                <p>La redacción externa es asistencia técnica. La asunción y firma, la tramitación de la aprobación cuando corresponda y la implantación de las medidas son del contratista.</p>
+                <p>La redacción externa es asistencia técnica. En el PSS, la asunción y firma y la tramitación de su aprobación son del contratista; en el DGP, la supervisión se realiza por cuenta del promotor a través del técnico competente designado, con el visto bueno del coordinador de seguridad y salud cuando intervienen varias empresas o autónomos. La implantación de las medidas corresponde a las empresas que ejecutan los trabajos.</p>
               </article>
             </div>
           </section>
