@@ -42,7 +42,7 @@ const faqs = [
   {
     question: "¿La redacción externa incluye la aprobación y la implantación?",
     answer:
-      "No. Prestamos asistencia técnica externa de redacción. El contratista aporta la información veraz, asume y firma el documento, tramita su aprobación cuando corresponda e implanta las medidas en obra.",
+      "No. La redacción externa no incluye la aprobación ni la implantación. En obras con proyecto, el PSS lo asume y firma el contratista y se somete a la aprobación del coordinador de seguridad y salud, o de la dirección facultativa cuando no sea necesaria su designación. En obras sin proyecto, el Documento de Gestión Preventiva se supervisa por cuenta del promotor a través del técnico competente designado; si intervienen varias empresas o autónomos, el coordinador de seguridad y salud comprueba su idoneidad y le da el visto bueno. La implantación de las medidas corresponde siempre a las empresas que ejecutan los trabajos.",
   },
   {
     question: "¿Qué pasa si el coordinador pide cambios en el PSS?",
@@ -184,7 +184,7 @@ export default function PssDgpServicePage() {
             </article>
             <article className="content-card">
               <h3>Entrega editable y trazable</h3>
-              <p>Recibes el documento en formato editable, listo para asumir y firmar.</p>
+              <p>Recibes el documento en formato editable: el PSS, listo para que el contratista lo asuma y firme; el DGP, listo para su supervisión por cuenta del promotor.</p>
             </article>
             <article className="content-card">
               <h3>Una adaptación incluida</h3>
@@ -259,10 +259,10 @@ export default function PssDgpServicePage() {
           <div className="content-callout">
             <h2>Delimitación del servicio</h2>
             <p>
-              Somos asistencia técnica externa de redacción. El contratista
-              aporta la información veraz de la obra, asume y firma el
-              documento, tramita su aprobación cuando corresponda e implanta
-              las medidas preventivas en obra.
+              Somos asistencia técnica externa de redacción. En obras con proyecto, el contratista asume y firma el PSS y lo somete a la aprobación del coordinador de seguridad y salud, o de la dirección facultativa cuando no sea necesaria su designación.
+              En obras sin proyecto, el Documento de Gestión Preventiva se supervisa por cuenta del promotor a través del técnico competente designado; si intervienen varias empresas o autónomos, el coordinador de seguridad y salud comprueba su idoneidad y le da el visto bueno.
+              En ambos casos, las empresas que ejecutan los trabajos deben aportar información veraz e implantar las medidas previstas.
+              
             </p>
           </div>
         </section>

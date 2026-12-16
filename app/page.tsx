@@ -199,7 +199,7 @@ export default function Home() {
           {[
             ['A', 'Revisión técnica inicial', 'Comprobación del proyecto, ESS/EBSS y alcance efectivo de los trabajos.'],
             ['B', 'Redacción específica', 'Procedimientos, riesgos, medidas, equipos y organización adaptados a la obra.'],
-            ['C', 'Entrega editable y trazable', 'Borrador preparado para revisión, firma y tramitación por el contratista.'],
+            ['C', 'Entrega editable y trazable', 'Borrador preparado para revisión y, en el PSS, firma y tramitación por el contratista; en el DGP, supervisión por cuenta del promotor.'],
             ['D', 'Adaptación incluida', 'Una ronda de subsanación ante observaciones motivadas del CSS.'],
           ].map(([letter, title, copy]) => (
             <article key={letter}><span>{letter}</span><div><h3>{title}</h3><p>{copy}</p></div></article>
@@ -216,7 +216,7 @@ export default function Home() {
           <li><span>01</span><h3>Define la obra</h3><p>Indica si existe proyecto, el PEM, el plazo y los trabajos principales.</p></li>
           <li><span>02</span><h3>Revisión inicial</h3><p>Comprobamos la documentación y confirmamos alcance, tarifa y fecha de entrega.</p></li>
           <li><span>03</span><h3>Anticipo y redacción</h3><p>En PSS se abona el 50% para comenzar; en obras sin proyecto, el 100%.</p></li>
-          <li><span>04</span><h3>Entrega y adaptación</h3><p>Recibes el borrador listo para revisión, firma y aprobación cuando proceda.</p></li>
+          <li><span>04</span><h3>Entrega y adaptación</h3><p>Recibes el borrador listo para revisión y, según el documento, firma y aprobación del PSS o supervisión del DGP por cuenta del promotor.</p></li>
         </ol>
       </section>
 
@@ -287,7 +287,7 @@ export default function Home() {
 
       <section className="legal-note">
         <span className="legal-mark">i</span>
-        <div><strong>Delimitación del servicio técnico</strong><p>La asistencia externa a la redacción no sustituye las obligaciones del contratista. La empresa contratista debe aportar información veraz, asumir y firmar el documento, tramitar su aprobación cuando corresponda e implantar efectivamente las medidas en obra.</p></div>
+        <div><strong>Delimitación del servicio técnico</strong><p>La asistencia externa a la redacción no sustituye las obligaciones de cada interviniente. En obras con proyecto, el contratista asume y firma el PSS y lo somete a la aprobación del coordinador de seguridad y salud, o de la dirección facultativa cuando no sea necesaria su designación. En obras sin proyecto, el Documento de Gestión Preventiva se supervisa por cuenta del promotor a través del técnico competente designado; si intervienen varias empresas o autónomos, el coordinador de seguridad y salud comprueba su idoneidad y le da el visto bueno. Las empresas que ejecutan los trabajos deben aportar información veraz e implantar efectivamente las medidas en obra.</p></div>
         <div className="legal-links"><a href="https://www.boe.es/eli/es/rd/1997/10/24/1627" target="_blank" rel="noreferrer">RD 1627/1997 ↗</a><a href="https://www.insst.es/materias/sectores-de-actividad/construccion/faq" target="_blank" rel="noreferrer">Criterios INSST ↗</a></div>
       </section>
 

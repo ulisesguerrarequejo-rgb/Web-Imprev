@@ -44,7 +44,7 @@ export default function LegalNoticePage() {
 
       <section>
         <h2>4. Responsabilidades profesionales</h2>
-        <p>La asistencia externa a la redacción no sustituye las obligaciones legales del contratista. La empresa contratista debe facilitar información veraz, asumir y firmar el documento, tramitar su aprobación cuando corresponda e implantar efectivamente las medidas previstas en obra.</p>
+        <p>La asistencia externa a la redacción no sustituye las obligaciones legales de cada interviniente. En obras con proyecto, el contratista asume y firma el PSS y lo somete a la aprobación del coordinador de seguridad y salud, o de la dirección facultativa cuando no sea necesaria su designación. En obras sin proyecto, el Documento de Gestión Preventiva se supervisa por cuenta del promotor a través del técnico competente designado; si intervienen varias empresas o autónomos, el coordinador de seguridad y salud comprueba su idoneidad y le da el visto bueno. Las empresas que ejecutan los trabajos deben facilitar información veraz e implantar efectivamente las medidas previstas en obra.</p>
       </section>
 
       <section>
@@ -57,7 +57,7 @@ export default function LegalNoticePage() {
         <p>El tratamiento de datos personales y el uso de tecnologías de almacenamiento se explican en la <a href="/privacidad">Política de privacidad</a> y la <a href="/cookies">Política de cookies</a>.</p>
       </section>
 
-      <p className="legal-updated">Última actualización: 27 de agosto de 2026.</p>
+      <p className="legal-updated">Última actualización: 16 de diciembre de 2026.</p>
     </LegalPageLayout>
   );
 }
