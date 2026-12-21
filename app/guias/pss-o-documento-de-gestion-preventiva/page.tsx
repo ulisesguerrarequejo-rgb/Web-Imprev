@@ -3,7 +3,7 @@ import Link from "next/link";
 import { SiteFooter, SiteHeader } from "../../components/SiteChrome";
 
 const pageUrl =
-  "https://www.implementandoprevencion.es/guias/pss-o-documento-de-gestion-preventiva/";
+  "https://www.implementandoprevencion.es/guias/pss-o-documento-de-gestion-preventiva";
 
 export const metadata: Metadata = {
   title: {
@@ -70,7 +70,7 @@ export default function PssVsDgpGuidePage() {
               y controlarlos.
             </p>
             <div className="hero-actions">
-              <Link className="primary-button" href="/pss-y-documento-de-gestion-preventiva/">
+              <Link className="primary-button" href="/pss-y-documento-de-gestion-preventiva">
                 Ver el servicio de redacción
               </Link>
               <a className="ghost-button" href={whatsappUrl} target="_blank" rel="noreferrer">
@@ -241,7 +241,7 @@ export default function PssVsDgpGuidePage() {
                 </p>
               </div>
               <div className="contact-actions">
-                <Link className="primary-button" href="/pss-y-documento-de-gestion-preventiva/">
+                <Link className="primary-button" href="/pss-y-documento-de-gestion-preventiva">
                   Ver el servicio de redacción
                 </Link>
                 <a className="ghost-button" href={whatsappUrl} target="_blank" rel="noreferrer">
