@@ -169,7 +169,7 @@ export default function Home() {
               <li>Una ronda de adaptación motivada ante el CSS</li>
             </ul>
             <a href="#calculadora">Calcular según PEM <span>→</span></a>
-            <a href="/pss-y-documento-de-gestion-preventiva/">Ver el servicio completo</a>
+            <a href="/pss-y-documento-de-gestion-preventiva">Ver el servicio completo</a>
           </article>
           <article className="service-feature">
             <div className="service-index">02</div>
@@ -182,7 +182,7 @@ export default function Home() {
               <li>Medios de protección y recursos necesarios</li>
               <li>Tarifa fija desde 180 € + IVA</li>
             </ul>
-            <a href="/pss-y-documento-de-gestion-preventiva/">Ver el servicio completo</a>
+            <a href="/pss-y-documento-de-gestion-preventiva">Ver el servicio completo</a>
             <button type="button" onClick={() => { setService('dgp'); document.querySelector('#calculadora')?.scrollIntoView(); }}>Ver tarifa cerrada <span>→</span></button>
           </article>
         </div>
@@ -282,7 +282,7 @@ export default function Home() {
             <details key={question} open={index === 0}><summary><span>{String(index + 1).padStart(2, '0')}</span>{question}<i aria-hidden="true">+</i></summary><p>{answer}</p></details>
           ))}
         </div>
-        <p><a href="/guias/pss-o-documento-de-gestion-preventiva/">Guía comparativa: PSS o DGP</a></p>
+        <p><a href="/guias/pss-o-documento-de-gestion-preventiva">Guía comparativa: PSS o DGP</a></p>
       </section>
 
       <section className="legal-note">
